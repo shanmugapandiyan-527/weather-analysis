@@ -19,7 +19,7 @@ plt.plot(df["Date"], df["Temperature"])
 
 plt.xlabel=("Date")
 plt.ylabel=("Temperature (°C)")
-plt.title("Daily Temperature")
+plt.title("-- Daily Temperature --")
 
 plt.xticks(rotation=180)
 plt.show()
